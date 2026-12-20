@@ -8,8 +8,6 @@
 
 ## Împărțirea muncii
 
-### Tabelul propus (Săptămâna 12)
-
 | Membru | Zonă principală | Funcționalități (F / R) | Clase și metode asumate | Componente tehnice |
 | :--- | :--- | :--- | :--- | :--- |
 | **Mălina** | Filme, săli, proiecții și polimorfism | **F2**, **F3**, **R4** | `Film`, `Sala`, `Proiectie`, `TipProiectie`, `ProiectieStandard`, `Proiectie3D`, `ProiectieVIP`<br>Din `Cinema`: `AdaugaProiectie()` | **Polimorfism (A3):** ierarhia `TipProiectie`<br>**Wrapper consolă (A6):** `IUserInterface`, `ConsolaUI` |
