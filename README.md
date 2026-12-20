@@ -3,4 +3,4 @@
 ## Arhitectură
 
 ### Diagrama de clase v1
-![Diagrama de clase v1](docs/diagrama-uml-v1.jpeg)
+![Diagrama de clase v1](docs/DIAGRAME_UML.jpeg)
