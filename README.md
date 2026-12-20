@@ -6,6 +6,7 @@
 ![Diagrama de clase v1](docs/DIAGRAME_UML.jpeg)
 
 
+# 
 ## Împărțirea muncii
 
 | Membru | Zonă principală | Funcționalități (F / R) | Clase și metode asumate | Componente tehnice |
